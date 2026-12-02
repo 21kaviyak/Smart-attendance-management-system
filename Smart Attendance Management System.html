@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Smart Attendance Management System</title>
+<style>
+:root{--bg:#f6f8fc;--card:#fff;--text:#14213d;--muted:#55627a;--accent:#2563eb;--accent2:#0ea5a4;--line:#e2e8f0;--ok:#16a34a;--bad:#dc2626;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1220;--card:#131c2e;--text:#e8eefc;--muted:#9fb0cc;--accent:#60a5fa;--accent2:#2dd4bf;--line:#243049;--ok:#4ade80;--bad:#f87171;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b1220;--card:#131c2e;--text:#e8eefc;--muted:#9fb0cc;--accent:#60a5fa;--accent2:#2dd4bf;--line:#243049;--ok:#4ade80;--bad:#f87171;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav .wrap{display:flex;gap:18px;align-items:center;overflow-x:auto;padding-top:12px;padding-bottom:12px;white-space:nowrap}
+nav b{margin-right:auto}
+nav a{color:var(--muted);text-decoration:none;font-size:14px}
+nav a:hover{color:var(--accent)}
+header{padding:64px 0 48px;text-align:center}
+.tag{display:inline-block;padding:4px 14px;border-radius:99px;background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--accent);font-size:13px;font-weight:600}
+h1{font-size:clamp(30px,6vw,52px);line-height:1.15;margin:16px 0}
+h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+header p{max-width:640px;margin:0 auto;color:var(--muted);font-size:18px}
+section{padding:40px 0}
+h2{font-size:28px;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h3{margin:0 0 6px;font-size:17px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.ico{font-size:26px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 16px;font-weight:600}
+.flow{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.flow div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:14px;text-align:center}
+.flow i{color:var(--accent);font-style:normal;font-weight:700}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:14px}
+th,td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line)}
+th{color:var(--muted);font-weight:600}
+button{font:inherit;cursor:pointer;border:0;border-radius:8px;padding:6px 14px;font-weight:600;color:#fff}
+.p{background:var(--ok)}.a{background:var(--bad)}
+.stat{display:flex;gap:16px;margin-top:14px;flex-wrap:wrap;color:var(--muted)}
+.stat b{color:var(--text)}
+footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>📋 SAMS</b><a href="#about">About</a><a href="#features">Features</a><a href="#tech">Technology</a><a href="#flow">Workflow</a><a href="#db">Database</a><a href="#demo">Demo</a></div></nav>
+
+<header><div class="wrap">
+<span class="tag">Object-Oriented Programming using Java · Lab Micro Project</span>
+<h1>Smart <span>Attendance</span> Management System</h1>
+<p>A desktop application that replaces paper registers with a fast, accurate and secure digital attendance system for educational institutions.</p>
+</div></header>
+
+<section id="about"><div class="wrap">
+<h2>About the Project</h2>
+<p class="sub">Domain: EdTech (Education Technology)</p>
+<div class="card"><p>Manual attendance is slow, error-prone and easy to manipulate. The Smart Attendance Management System lets staff mark attendance in a few clicks, stores every record in a MySQL database, and generates reports instantly. It is built with core OOP principles in Java: encapsulation, inheritance, abstraction and polymorphism.</p></div>
+</div></section>
+
+<section id="features"><div class="wrap">
+<h2>Key Features</h2><p class="sub">What the system can do</p>
+<div class="grid">
+<div class="card"><div class="ico">🔐</div><h3>Secure Login</h3><p>Role-based access for Admin and Faculty with validated credentials.</p></div>
+<div class="card"><div class="ico">🎓</div><h3>Student Management</h3><p>Add, update, search and delete student records.</p></div>
+<div class="card"><div class="ico">✅</div><h3>Mark Attendance</h3><p>Mark Present or Absent by class and date in one screen.</p></div>
+<div class="card"><div class="ico">📊</div><h3>Reports</h3><p>Daily, monthly and student-wise attendance percentage.</p></div>
+<div class="card"><div class="ico">⚠️</div><h3>Low Attendance Alert</h3><p>Flags students below the required percentage.</p></div>
+<div class="card"><div class="ico">🗄️</div><h3>Persistent Storage</h3><p>All data is safely stored in MySQL through JDBC.</p></div>
+</div>
+</div></section>
+
+<section id="tech"><div class="wrap">
+<h2>Technology Stack</h2><p class="sub">Tools used to build the project</p>
+<div class="chips"><span class="chip">☕ Java (Core + OOP)</span><span class="chip">🖼️ Java Swing (UI)</span><span class="chip">🔌 JDBC</span><span class="chip">🐬 MySQL</span></div>
+</div></section>
+
+<section id="flow"><div class="wrap">
+<h2>System Workflow</h2><p class="sub">How data moves through the application</p>
+<div class="flow"><div>Login Screen<br>(Swing)</div><i>→</i><div>Dashboard</div><i>→</i><div>Business Logic<br>(Java classes)</div><i>→</i><div>JDBC Connection</div><i>→</i><div>MySQL Database</div><i>→</i><div>Reports</div></div>
+</div></section>
+
+<section id="db"><div class="wrap">
+<h2>Database Design</h2><p class="sub">Main MySQL tables</p>
+<div class="grid">
+<div class="card"><h3>users</h3><p>user_id, username, password, role</p></div>
+<div class="card"><h3>students</h3><p>student_id, name, roll_no, department, year</p></div>
+<div class="card"><h3>attendance</h3><p>att_id, student_id, date, status</p></div>
+</div>
+</div></section>
+
+<section id="demo"><div class="wrap">
+<h2>Live Demo</h2><p class="sub">Try marking attendance (sample data)</p>
+<div class="tw"><table>
+<thead><tr><th>Roll No</th><th>Name</th><th>Status</th><th>Action</th></tr></thead>
+<tbody id="rows"></tbody></table></div>
+<div class="stat"><span>Present: <b id="np">0</b></span><span>Absent: <b id="na">0</b></span><span>Attendance: <b id="pc">0%</b></span></div>
+</div></section>
+
+<footer><div class="wrap">
+Developed by Kaviya · B.E. Computer Science and Engineering<br>Prathyusha Engineering College · Academic Year 2026–2027
+</div></footer>
+
+<script>
+var S=[["CS101","Arun"],["CS102","Divya"],["CS103","Karthik"],["CS104","Meena"],["CS105","Suresh"]];
+var st=S.map(function(){return "Present"});
+function draw(){
+  var h="",p=0;
+  S.forEach(function(s,i){
+    if(st[i]==="Present")p++;
+    var ok=st[i]==="Present";
+    h+="<tr><td>"+s[0]+"</td><td>"+s[1]+"</td><td style='color:var(--"+(ok?"ok":"bad")+");font-weight:600'>"+st[i]+"</td><td><button class='"+(ok?"a":"p")+"' onclick='t("+i+")'>Mark "+(ok?"Absent":"Present")+"</button></td></tr>";
+  });
+  document.getElementById("rows").innerHTML=h;
+  document.getElementById("np").textContent=p;
+  document.getElementById("na").textContent=S.length-p;
+  document.getElementById("pc").textContent=Math.round(p*100/S.length)+"%";
+}
+function t(i){st[i]=st[i]==="Present"?"Absent":"Present";draw()}
+draw();
+</script>
+</body>
+</html>
